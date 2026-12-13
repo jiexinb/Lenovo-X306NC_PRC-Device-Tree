@@ -125,6 +125,3 @@ TW_INCLUDE_LEGACY_SBIN := true
 BOARD_ROOT_EXTRA_FOLDERS += sbin# 解决 sbin 问题
 TW_USE_SBIN := true
 BOARD_ROOT_EXTRA_FOLDERS += sbin
-
-# 解决 fstab 找不到问题
-TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery.fstab
