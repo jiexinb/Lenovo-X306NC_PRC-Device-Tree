@@ -137,11 +137,10 @@ TW_BRIGHTNESS_PATH := /sys/class/leds/lcd-backlight/brightness
 TW_MAX_BRIGHTNESS := 255
 TW_DEFAULT_BRIGHTNESS := 128
 
-# ==================== 继承的配置 ====================
-# 继承 Omni TWRP 基础配置
-$(call inherit-product, build/target/product/embedded.mk)
-$(call inherit-product, build/target/product/generic.mk)
-$(call inherit-product, build/target/product/telephony.mk)
+# ==================== 继承的配置 (Android 11 适配) ====================
+# 继承 Android 11 的 64 位核心配置和语言包
+$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/languages_full.mk)
 
 # ==================== 所有需要的包 ====================
 PRODUCT_PACKAGES += \
