@@ -153,3 +153,7 @@ PRODUCT_PACKAGES += \
     mkfs.exfat \
     ntfsfix \
     ntfs-3g
+
+# 强制拷贝预编译 dtb 到输出目录
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/prebuilt/dtb.img:$(PRODUCT_OUT)/dtb.img
