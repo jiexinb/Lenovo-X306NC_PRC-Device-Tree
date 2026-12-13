@@ -120,5 +120,6 @@ FOX_AB_DEVICE := 0
 FOX_VIRTUAL_AB_DEVICE := 0
 FOX_VANILLA_BUILD := 1
 FOX_USE_TWRP_RECOVERY_IMAGE_BUILDER := 1
-# 强制恢复 Android 11 下的 sbin 目录结构，解决橙狐打包脚本报错
-TW_USE_SBIN := true
+# 彻底解决 Android 11 中橙狐脚本找不到 sbin 的问题
+TW_INCLUDE_LEGACY_SBIN := true
+BOARD_ROOT_EXTRA_FOLDERS += sbin
