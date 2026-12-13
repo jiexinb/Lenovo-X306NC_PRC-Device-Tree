@@ -123,3 +123,6 @@ FOX_USE_TWRP_RECOVERY_IMAGE_BUILDER := 1
 # 彻底解决 Android 11 中橙狐脚本找不到 sbin 的问题
 TW_INCLUDE_LEGACY_SBIN := true
 BOARD_ROOT_EXTRA_FOLDERS += sbin
+# 强制保留 sbin 并让其正常挂载
+TW_USE_SBIN := true
+BOARD_ROOT_EXTRA_FOLDERS += sbin
